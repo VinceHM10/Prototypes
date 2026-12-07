@@ -31,7 +31,7 @@ This project is part of my study and preparation workflow for the **JavaScript C
 ### 1. Clone the repository
 
 ```bash
-git clone <VINCEHM10>
+git clone <VinceHM10>
 cd <Prototypes>
 ```
 
@@ -40,7 +40,7 @@ cd <Prototypes>
 Run the script using the Node.js runtime environment directly from your terminal:
 
 ````bash
-node prototypws.js  ```
+node prototypes.js  ```
 ````  
 
 ## Notes
